@@ -22,7 +22,8 @@ qwen-deployment-example/
 
 ## 功能特性
 
-- 支持多种Qwen模型（如Qwen-7B、Qwen-14B等）
+- 支持多种Qwen模型（如Qwen-7B、Qwen-14B、Qwen-72B、Qwen3.5-Plus等）
+- 支持DeepSeek最新模型（DeepSeek V2、DeepSeek V2.5）
 - 前端界面可切换不同模型
 - 一键部署
 - RESTful API接口
