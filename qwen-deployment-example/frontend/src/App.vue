@@ -15,6 +15,9 @@
             <el-radio label="qwen-7b">Qwen-7B</el-radio>
             <el-radio label="qwen-14b">Qwen-14B</el-radio>
             <el-radio label="qwen-72b">Qwen-72B</el-radio>
+            <el-radio label="qwen3.5-plus">Qwen3.5-Plus</el-radio>
+            <el-radio label="deepseek-v2">DeepSeek V2</el-radio>
+            <el-radio label="deepseek-v2.5">DeepSeek V2.5</el-radio>
           </el-radio-group>
           
           <div class="model-info">

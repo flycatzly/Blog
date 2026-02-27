@@ -28,6 +28,21 @@ SUPPORTED_MODELS = {
         "model_id": "Qwen/Qwen-72B-Chat",
         "max_length": 8192,
         "default_temperature": 0.7
+    },
+    "qwen3.5-plus": {
+        "model_id": "Qwen/Qwen3.5-Plus",
+        "max_length": 16384,
+        "default_temperature": 0.7
+    },
+    "deepseek-v2": {
+        "model_id": "deepseek-ai/DeepSeek-V2",
+        "max_length": 16384,
+        "default_temperature": 0.7
+    },
+    "deepseek-v2.5": {
+        "model_id": "deepseek-ai/DeepSeek-V2.5",
+        "max_length": 16384,
+        "default_temperature": 0.7
     }
 }
 
